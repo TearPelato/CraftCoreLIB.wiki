@@ -1,7 +1,7 @@
 Welcome to the CraftCoreLIB wiki!
 Setting Up the lib on your own project:
 in your `build.gradle` file add this:
-```
+```groovy
 repositories {
    maven {
       name = 'LiukRast Maven'
