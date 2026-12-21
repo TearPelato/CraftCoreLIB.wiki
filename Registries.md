@@ -72,4 +72,17 @@ public class ModCreativeTabs{
 
 
 ```
+and for the mod registries
+```java
+
+public class ModRegistries {
+    // Create the same registry as vanilla code on BuiltInRegistry
+
+
+
+
+}
+
+
+```
 
